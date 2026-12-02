@@ -1,3 +1,4 @@
+// The gate reads /output/entry.txt as UTF-8 text of 1-280 characters.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
